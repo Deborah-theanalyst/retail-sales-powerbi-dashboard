@@ -4,7 +4,7 @@ My first Power BI project: an interactive retail sales dashboard built from a pr
 
 > **Note:** The data is made-up practice data, so the numbers are not real business results.
 
-![Dashboard screenshot](dashboard.png)
+![Dashboard screenshot](Dashboard%20screenshot.png)
 
 ## Project goal
 
